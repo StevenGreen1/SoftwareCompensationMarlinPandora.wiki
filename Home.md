@@ -13,6 +13,11 @@ The following jet energy resolutions were made with the master branch of this ve
 | 500 |2.97917 | 0.0380664 |
 | --- | --- |
 
+| Command | Description |
+| --- | --- |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
+
 The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_09 are:
 
 JER
