@@ -13,8 +13,9 @@ The following jet energy resolutions were made with the master branch of this ve
 
 The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_09 are:
 
-JER
-3.72924
-2.96688
-2.88185
-3.00774
+| Jet Energy / GeV | JER | 
+| --- | --- | 
+| 91 | 3.72924 | 
+| 200 | 2.96688 | 
+| 360 | 2.88185 | 
+| 500 | 3.00774 | 
