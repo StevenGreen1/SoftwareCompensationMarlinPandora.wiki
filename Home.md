@@ -12,8 +12,8 @@ The following jet energy resolutions were made with the master branch of this ve
 | 500 |2.97917 | 0.0380664 |
 | --- | --- |
 
-| Jet Energy | Description |
-| --- | --- |
+| Jet Energy / GeV | JER | JER Error |
+| --- | --- | --- |
 | `git status` | List all *new or modified* files |
 | `git diff` | Show file differences that **haven't been** staged |
 
