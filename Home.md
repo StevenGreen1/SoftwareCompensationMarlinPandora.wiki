@@ -4,17 +4,23 @@ Welcome to the SoftwareCompensationMarlinPandora wiki!
 
 The following jet energy resolutions were made with the master branch of this version of MarlinPandora on 7-4-16. 
 
-Jet Energy / GeV : 
+Jet Energy / GeV
 91
 200
 360
 500
 
-JER	JER Error
-4.03499	0.0518544
-3.11975	0.0399869
-2.8976	0.0369068
-2.97917	0.0380664
+JER
+4.03499
+3.11975
+2.8976
+2.97917
+
+JER Error
+0.0518544
+0.0399869
+0.0369068
+0.0380664
 
 The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_09 are:
 
