@@ -20,7 +20,7 @@ The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_07
 | 360 | 3.07959 | 
 | 500 | 3.19677 | 
 
-The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_08 (with energy truncation of 1 GeV, clean clusters and scale hot hadrons) are:
+The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_08 (100 ns timing cut, with energy truncation of 1 GeV, clean clusters and scale hot hadrons) are:
 
 | Jet Energy / GeV | Default | Perfect Photon | Perfect NHad | PerfectPFA |
 | --- | --- | --- | --- | --- |
