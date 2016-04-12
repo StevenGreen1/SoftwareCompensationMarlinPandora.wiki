@@ -1,7 +1,6 @@
 # Version 1 Results #
 These jet energy resolutions were made with software compensation applied to charged hadrons at the reclustering stage only.  There are no other energy correction plugins applied to the NoSC stage i.e. no scale hot hadrons or clean clusters.
 
-
 | Jet Energy / GeV | PandoraSettingsDefault NoSC | PandoraSettingsDefault SC | PandoraSettingsPerfectPFA NoSC | PandoraSettingsPerfectPFA SC |
 | --- | --- | --- | --- | --- |
 | 91 | 4.17968 +- 0.0537137 | 4.16926 +- 0.0535799 | 3.14312 +- 0.0403927 | 3.1424 +- 0.0404328 | 
