@@ -12,6 +12,7 @@ The following jet energy resolutions were made with the master branch of this ve
 | 500 |2.97917 | 0.0380664 |
 
 The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_08 are:
+
 | Jet Energy / GeV | Default | Perfect Photon | Perfect NHad | PerfectPFA |
 | --- | --- | --- | --- | --- |
 | 91 | 3.76878 | 3.72728 | 3.48386 | 2.95506 |
