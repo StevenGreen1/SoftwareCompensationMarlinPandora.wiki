@@ -11,7 +11,16 @@ The following jet energy resolutions were made with the master branch of this ve
 | 360 | 2.8976 | 0.0369068 |
 | 500 |2.97917 | 0.0380664 |
 
-The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_08 are:
+The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_07 (100 ns timing cut, with energy truncation of 10^6 GeV, clean clusters and scale hot hadrons) are:
+
+| Jet Energy / GeV | Default | 
+| --- | --- | 
+| 91 | 3.80701 | 
+| 200 | 3.07541 |
+| 360 | 3.07959 | 
+| 500 | 3.19677 | 
+
+The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_08 (with energy truncation of 1 GeV, clean clusters and scale hot hadrons) are:
 
 | Jet Energy / GeV | Default | Perfect Photon | Perfect NHad | PerfectPFA |
 | --- | --- | --- | --- | --- |
