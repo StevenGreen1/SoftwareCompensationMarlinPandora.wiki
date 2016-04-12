@@ -20,7 +20,7 @@ The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_08
 | 360 | 2.87917 | 2.76730 | 2.15843 | 1.74811 |
 | 500 | 3.01961 | 2.82920 | 2.16323 | 1.66852 |
 
-| Jet Energy / GeV | JER | 
+| Jet Energy / GeV | Default | Perfect Photon | Perfect NHad | PerfectPFA | Muon |
 | --- | --- | 
 | 91 | 3.72924 | 
 | 200 | 2.96688 | 
