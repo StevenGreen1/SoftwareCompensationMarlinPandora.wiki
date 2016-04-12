@@ -9,6 +9,8 @@ These jet energy resolutions were made with software compensation applied to cha
 | 360 | 3.41194 +- 0.043458 | 3.10779 +- 0.039584 | 2.00959 +- 0.025593 | 2.00356 +- 0.0255194 | 
 | 500 | 3.50582 +- 0.0447957 | 3.19332 +- 0.0408027 | 1.97017 +- 0.025174 | 1.97172 +- 0.0251937 | 
 
+There numbers had incorrect calibration constants applied.  Am rerunning jets again.
+
 ***
 
 The reference JER made for the validation of MarlinPandora for ilcsoft_v01_17_08 are:
