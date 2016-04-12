@@ -11,3 +11,9 @@ They have a 100ns timing cut and no energy truncation.
 | 360 | 3.23949 | waiting | 4.057 | 
 | 500 | 3.4070 | waiting | 4.057 | 
 
+| Jet Energy / GeV | PerfectPFA | PerfectPFA NoECorr | PerfectPFA SoftComp |
+| --- | --- | --- | --- |
+| 91 | 3.07146 | waiting | 3.7915 | 
+| 200 | 2.37473 | waiting | 3.2708 | 
+| 360 | 2.16739 | waiting | 3.06322 | 
+| 500 | 2.16931 | waiting | 3.03775 | 
