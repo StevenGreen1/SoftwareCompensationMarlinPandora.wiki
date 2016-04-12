@@ -2,7 +2,7 @@
 These jet energy resolutions were made with software compensation applied to charged hadrons at the reclustering stage only.
 
 
-| Jet Energy / GeV | PandoraSettingsDefault NoSC | PandoraSettingsDefault SC | PandoraSettingsPerfectPFA NoSC | PandoraSettingsPerfectPFA NoSC |
+| Jet Energy / GeV | PandoraSettingsDefault NoSC | PandoraSettingsDefault SC | PandoraSettingsPerfectPFA NoSC | PandoraSettingsPerfectPFA SC |
 | --- | --- | --- | --- | --- |
 | 91 | 4.17968 +- 0.0537137 | 4.16926 +- 0.0535799 | 3.14312 +- 0.0403927 | 3.1424 +- 0.0404328 | 
 | 200 | 3.38133 +- 0.0433397 | 3.31243 +- 0.0424566 | 2.25801 +- 0.0289417 | 2.26185 +- 0.0289909 | 
