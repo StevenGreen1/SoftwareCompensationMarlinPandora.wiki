@@ -1,0 +1,8 @@
+# Version 3 #
+The code now includes the scripts used for making the weights for software compensation.  This consists of a processor to read out the relevant information and a root macro for performing a TMinuit fit to this data.
+
+The data used for the weight training is 10,000 x Kaon0L and Neutron samples.  The energies used in training are 10, 20, 30, 40, 50, 60, 70, 80, 90 and 100 GeV.
+
+The software compensation is applied to all clusters (charged and neutral) at the clustering stage, but not at the final PFO stage.  Isolated hits are included in the calculation.  
+
+The jet energy resolutions are being processed now.  Again, no hadronic energy truncation is applied and there is a 100ns timing cut applied to the samples.  The calibration constants used here were determined with PandoraSettingsDefault with the clean clusters and scale hot hadrons energy correction plugins. 
