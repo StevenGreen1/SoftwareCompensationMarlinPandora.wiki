@@ -6,3 +6,6 @@ The data used for the weight training is 10,000 x Kaon0L and Neutron samples.  T
 The software compensation is applied to all clusters (charged and neutral) at the clustering stage, but not at the final PFO stage.  Isolated hits are included in the calculation.  
 
 The jet energy resolutions are being processed now.  Again, no hadronic energy truncation is applied and there is a 100ns timing cut applied to the samples.  The calibration constants used here were determined with PandoraSettingsDefault with the clean clusters and scale hot hadrons energy correction plugins. 
+
+BUG:
+There is a bug in the RegisterHitsForSC which means that small clusters which exist in the current cluster list, but don't get formed into PFOs are used in the training to get the weights for software compensation.  Apparently this is a small fraction though so will see results now and correct later.
