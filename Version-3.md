@@ -9,3 +9,12 @@ The jet energy resolutions are being processed now.  Again, no hadronic energy t
 
 BUG:
 There is a bug in the RegisterHitsForSC which means that small clusters which exist in the current cluster list, but don't get formed into PFOs are used in the training to get the weights for software compensation.  Apparently this is a small fraction though so will see results now and correct later.
+
+| Jet Energy / GeV | Optimisation Studies JER | Default | Default NoECorr | Default SoftComp | Default SoftComp > 10GeV |
+| --- | --- | --- | --- | --- | --- |
+| 91 | | | | | |
+| 200 | 3.07541+-0.0394186 | 3.14968+-0.0403706 | 3.35719+-0.0430302 | 3.223+-0.0413104 | 3.20374+-0.0410635 |
+| 360 | | | | | |
+| 500 | | | | | |
+
+
