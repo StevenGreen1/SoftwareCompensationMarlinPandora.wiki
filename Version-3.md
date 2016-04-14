@@ -7,8 +7,15 @@ The software compensation is applied to all clusters (charged and neutral) at th
 
 The jet energy resolutions are being processed now.  Again, no hadronic energy truncation is applied and there is a 100ns timing cut applied to the samples.  The calibration constants used here were determined with PandoraSettingsDefault with the clean clusters and scale hot hadrons energy correction plugins. 
 
-BUG:
+###
+
+BUG IN CODE:
 There is a bug in the RegisterHitsForSC which means that small clusters which exist in the current cluster list, but don't get formed into PFOs are used in the training to get the weights for software compensation.  Apparently this is a small fraction though so will see results now and correct later.
+
+###
+
+BUG IN STEERING:
+Threshold cuts in ILDCaloDigi were set to wrong values.  Am rerunning again now.
 
 | Jet Energy / GeV | Optimisation Studies JER | Default | Default NoECorr | Default SoftComp | Default SoftComp > 10GeV | With Cell Truncation and ECorr |
 | --- | --- | --- | --- | --- | --- | --- |
