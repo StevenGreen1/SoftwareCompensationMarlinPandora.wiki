@@ -1,4 +1,4 @@
-# Version 3 #
+# Version 3 Results #
 The code now includes the scripts used for making the weights for software compensation.  This consists of a processor to read out the relevant information and a root macro for performing a TMinuit fit to this data.
 
 The data used for the weight training is 10,000 x Kaon0L and Neutron samples.  The energies used in training are 10, 20, 30, 40, 50, 60, 70, 80, 90 and 100 GeV.
