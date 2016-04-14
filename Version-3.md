@@ -15,7 +15,7 @@ There is a bug in the RegisterHitsForSC which means that small clusters which ex
 ***
 
 BUG IN STEERING:
-Threshold cuts in ILDCaloDigi were set to wrong values.  Am rerunning again now.
+Threshold cuts in ILDCaloDigi were set to wrong values.  Am retraining and then rerunning now.
 
 | Jet Energy / GeV | Optimisation Studies JER | Default | Default NoECorr | Default SoftComp | Default SoftComp > 10GeV | With Cell Truncation and ECorr |
 | --- | --- | --- | --- | --- | --- | --- |
