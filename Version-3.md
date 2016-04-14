@@ -15,7 +15,7 @@ There is a bug in the RegisterHitsForSC which means that small clusters which ex
 | 91 | | | | | |
 | 200 | 3.07541+-0.0394186 | 3.14968+-0.0403706 | 3.35719+-0.0430302 | 3.223+-0.0413104 | 3.20374+-0.0410635 |
 | 360 | 3.07959+-0.039414 | 3.239+-0.0412553 | 3.32745+-0.0423818 | 3.01499+-0.038402 | 2.97186+-0.0378527 |
-| 500 | | | | | |
+| 500 | 3.1967+-0.0408469 | | | | |
 
 | Jet Energy / GeV | PerfectPFA | PerfectPFA NoECorr | PerfectPFA SoftComp | PerfectPFA SoftComp > 10GeV |
 | --- | --- | --- | --- | --- | 
